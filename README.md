@@ -14,7 +14,7 @@ Report issues and propose changes in the Orbit project.
 ## Install
 
 ```sh
-go get github.com/azrtydxb/kuvryn-orbit-go@v0.25.0
+go get github.com/azrtydxb/kuvryn-orbit-go@v0.27.0
 ```
 
 The package is `orbitclient`:
